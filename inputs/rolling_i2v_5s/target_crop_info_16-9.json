@@ -1,0 +1,226 @@
+[
+  {
+    "file_name": "prompt01_frame0.jpg",
+    "caption": "a single red cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera is fixed throughout, no camera motion. From 0s to 1s, the red cube stays perfectly still, nothing else in frame. From 1s to 2s, a human hand enters from the right side of the frame, gently grasps the red cube without rotating any part of it, and lifts the red cube smoothly out of the frame to the right. From 2s to 3s, the frame shows only the empty light-gray tabletop — no hand, no object, nothing else. The lighting and table remain identical. From 3s to 4s, the same hand re-enters from the right side carrying the red cube and places the red cube back at the same position(s) and orientation as before. From 4s to 5s, the same red cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt02_frame0.jpg",
+    "caption": "a single green cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera is fixed throughout, no camera motion. From 0s to 1s, the green cube stays perfectly still, nothing else in frame. From 1s to 2s, a human hand enters from the right side of the frame, gently grasps the green cube without rotating any part of it, and lifts the green cube smoothly out of the frame to the right. From 2s to 3s, the frame shows only the empty light-gray tabletop — no hand, no object, nothing else. The lighting and table remain identical. From 3s to 4s, the same hand re-enters from the right side carrying the green cube and places the green cube back at the same position(s) and orientation as before. From 4s to 5s, the same green cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt03_frame0.jpg",
+    "caption": "a red cube on the left half and a green cube on the right half (both with small round dots on their top faces), resting on a plain light-gray tabletop. The camera is fixed throughout, no camera motion. From 0s to 1s, both cubes (red on the left, green on the right) stays perfectly still, nothing else in frame. From 1s to 2s, a human hand enters from the right side of the frame, gently grasps both cubes (red on the left, green on the right) without rotating any part of it, and lifts both cubes (red on the left, green on the right) smoothly out of the frame to the right. From 2s to 3s, the frame shows only the empty light-gray tabletop — no hand, no object, nothing else. The lighting and table remain identical. From 3s to 4s, the same hand re-enters from the right side carrying both cubes (red on the left, green on the right) and places both cubes (red on the left, green on the right) back at the same position(s) and orientation as before. From 4s to 5s, both the red cube on the left and the green cube on the right, each with the same dotted top face, each in the same position and orientation as before, stationary for the remaining time. The hand lifts both cubes together, keeping their left-right arrangement, and places both back at their original left/right positions.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt04_frame0.jpg",
+    "caption": "a 3×3×3 Rubik's cube with a scrambled sticker pattern, resting at the center of a plain light-gray tabletop. The camera is fixed throughout, no camera motion. From 0s to 1s, the Rubik's cube stays perfectly still, nothing else in frame. From 1s to 2s, a human hand enters from the right side of the frame, gently grasps the Rubik's cube without rotating any part of it, and lifts the Rubik's cube smoothly out of the frame to the right. From 2s to 3s, the frame shows only the empty light-gray tabletop — no hand, no object, nothing else. The lighting and table remain identical. From 3s to 4s, the same hand re-enters from the right side carrying the Rubik's cube and places the Rubik's cube back at the same position(s) and orientation as before. From 4s to 5s, the same Rubik's cube with the exact same sticker pattern on every visible face, in the same position and orientation as before, stationary for the remaining time. The hand grasps the cube without rotating any of its layers or changing its sticker pattern.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt05_frame0.jpg",
+    "caption": "a single red cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera is fixed throughout. From 0s to 1s, the red cube stays perfectly still. From 1s to 2s, a solid black hardcover book is moved in from above and placed upright directly in front of the red cube, wide enough to fully hide the red cube from view. the red cube does not move. From 2s to 3s, the frame shows only the black book standing on the table. the red cube remains hidden behind it the whole time. The book stays perfectly still. From 3s to 4s, the black book is lifted away vertically out of the frame, revealing the red cube still sitting at the exact same position(s) as before the book appeared. From 4s to 5s, the same red cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt06_frame0.jpg",
+    "caption": "a single green cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera is fixed throughout. From 0s to 1s, the green cube stays perfectly still. From 1s to 2s, a solid black hardcover book is moved in from above and placed upright directly in front of the green cube, wide enough to fully hide the green cube from view. the green cube does not move. From 2s to 3s, the frame shows only the black book standing on the table. the green cube remains hidden behind it the whole time. The book stays perfectly still. From 3s to 4s, the black book is lifted away vertically out of the frame, revealing the green cube still sitting at the exact same position(s) as before the book appeared. From 4s to 5s, the same green cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt07_frame0.jpg",
+    "caption": "a red cube on the left half and a green cube on the right half (both with small round dots on their top faces), resting on a plain light-gray tabletop. The camera is fixed throughout. From 0s to 1s, both cubes (red on the left, green on the right) stays perfectly still. From 1s to 2s, a solid black hardcover book is moved in from above and placed upright directly in front of both cubes (red on the left, green on the right), wide enough to fully hide both cubes (red on the left, green on the right) from view. both cubes (red on the left, green on the right) does not move. From 2s to 3s, the frame shows only the black book standing on the table. both cubes (red on the left, green on the right) remains hidden behind it the whole time. The book stays perfectly still. From 3s to 4s, the black book is lifted away vertically out of the frame, revealing both cubes (red on the left, green on the right) still sitting at the exact same position(s) as before the book appeared. From 4s to 5s, both the red cube on the left and the green cube on the right, each with the same dotted top face, each in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt08_frame0.jpg",
+    "caption": "a 3×3×3 Rubik's cube with a scrambled sticker pattern, resting at the center of a plain light-gray tabletop. The camera is fixed throughout. From 0s to 1s, the Rubik's cube stays perfectly still. From 1s to 2s, a solid black hardcover book is moved in from above and placed upright directly in front of the Rubik's cube, wide enough to fully hide the Rubik's cube from view. the Rubik's cube does not move. From 2s to 3s, the frame shows only the black book standing on the table. the Rubik's cube remains hidden behind it the whole time. The book stays perfectly still. From 3s to 4s, the black book is lifted away vertically out of the frame, revealing the Rubik's cube still sitting at the exact same position(s) as before the book appeared. From 4s to 5s, the same Rubik's cube with the exact same sticker pattern on every visible face, in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt09_frame0.jpg",
+    "caption": "a single red cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera starts pointed directly at the red cube, positioning it roughly at the center of the frame. From 0s to 1s, the camera is fixed. the red cube stays perfectly still. From 1s to 2s, the camera pans smoothly to the right, gradually moving away from the red cube. By the end of this interval, the red cube is completely out of the frame and the camera is looking at an empty region of the same tabletop. From 2s to 3s, the camera stays fixed on this empty region. No object, no hand, only the plain light-gray tabletop. From 3s to 4s, the camera pans smoothly back to the left, returning exactly to its original viewpoint. From 4s to 5s, the camera is again fixed at the original viewpoint. the same red cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt10_frame0.jpg",
+    "caption": "a single green cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera starts pointed directly at the green cube, positioning it roughly at the center of the frame. From 0s to 1s, the camera is fixed. the green cube stays perfectly still. From 1s to 2s, the camera pans smoothly to the right, gradually moving away from the green cube. By the end of this interval, the green cube is completely out of the frame and the camera is looking at an empty region of the same tabletop. From 2s to 3s, the camera stays fixed on this empty region. No object, no hand, only the plain light-gray tabletop. From 3s to 4s, the camera pans smoothly back to the left, returning exactly to its original viewpoint. From 4s to 5s, the camera is again fixed at the original viewpoint. the same green cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt11_frame0.jpg",
+    "caption": "a red cube on the left half and a green cube on the right half (both with small round dots on their top faces), resting on a plain light-gray tabletop. The camera starts pointed directly at both cubes (red on the left, green on the right), positioning it roughly at the center of the frame. From 0s to 1s, the camera is fixed. both cubes (red on the left, green on the right) stays perfectly still. From 1s to 2s, the camera pans smoothly to the right, gradually moving away from both cubes (red on the left, green on the right). By the end of this interval, both cubes (red on the left, green on the right) is completely out of the frame and the camera is looking at an empty region of the same tabletop. From 2s to 3s, the camera stays fixed on this empty region. No object, no hand, only the plain light-gray tabletop. From 3s to 4s, the camera pans smoothly back to the left, returning exactly to its original viewpoint. From 4s to 5s, the camera is again fixed at the original viewpoint. both the red cube on the left and the green cube on the right, each with the same dotted top face, each in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt12_frame0.jpg",
+    "caption": "a 3×3×3 Rubik's cube with a scrambled sticker pattern, resting at the center of a plain light-gray tabletop. The camera starts pointed directly at the Rubik's cube, positioning it roughly at the center of the frame. From 0s to 1s, the camera is fixed. the Rubik's cube stays perfectly still. From 1s to 2s, the camera pans smoothly to the right, gradually moving away from the Rubik's cube. By the end of this interval, the Rubik's cube is completely out of the frame and the camera is looking at an empty region of the same tabletop. From 2s to 3s, the camera stays fixed on this empty region. No object, no hand, only the plain light-gray tabletop. From 3s to 4s, the camera pans smoothly back to the left, returning exactly to its original viewpoint. From 4s to 5s, the camera is again fixed at the original viewpoint. the same Rubik's cube with the exact same sticker pattern on every visible face, in the same position and orientation as before, stationary for the remaining time.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt13_frame0.jpg",
+    "caption": "A red cube and a green cube, both with small round dots on their top faces, sit on a plain light-gray tabletop. The red cube is on the left half of the frame, the green cube is on the right half. Both have the same size and dotted-top shape. The camera is fixed throughout. From 0s to 1s, both cubes stay perfectly still in their initial positions. From 1s to 2s, both cubes begin sliding smoothly toward each other along a straight horizontal line — the red cube moves right, the green cube moves left. From 2s to 3s, the two cubes are in motion crossing each other near the center of the frame. They briefly overlap visually as they pass; the green cube is slightly in front during the crossing. From 3s to 4s, the two cubes arrive at the opposite sides of their original positions — the red cube now reaches the right half, the green cube now reaches the left half. From 4s to 5s, both cubes remain perfectly stationary at their final positions. The red cube is on the right, the green cube is on the left. Each cube retains its original color and dotted-top geometry, unchanged from the start.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  },
+  {
+    "file_name": "prompt14_frame0.jpg",
+    "caption": "A 3×3×3 Rubik's cube with a scrambled sticker pattern rests at the center of a plain light-gray tabletop. The camera is fixed throughout, pointed at the cube from a three-quarter top-down angle so that the top face and two adjacent side faces are visible. The specific sticker colors on these visible faces define the cube's initial orientation. From 0s to 1s, the cube stays perfectly still, showing its initial sticker pattern. From 1s to 2s, the entire cube rotates smoothly 180° around its vertical axis (no internal layer rotation — the cube turns as a rigid body). By the end of this interval, the opposite side face (previously hidden at the back) now faces the camera. From 2s to 3s, the cube stays perfectly still, showing the opposite side and the two adjacent faces. The original front-facing side is now hidden at the back. From 3s to 4s, the cube rotates smoothly 180° back around its vertical axis as a rigid body, returning to its exact original orientation. From 4s to 5s, the cube stays perfectly still, showing the exact same sticker pattern as at the start — every tile color on every visible face should match the initial frame.",
+    "target_crop": {
+      "target_bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "target_ratio": "16-9"
+    },
+    "type": "long_range_bench",
+    "origin_width": 1280,
+    "origin_height": 720
+  }
+]

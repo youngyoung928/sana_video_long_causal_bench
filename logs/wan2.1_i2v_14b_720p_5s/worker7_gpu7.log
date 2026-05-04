@@ -1,0 +1,30 @@
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/model.py:31: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/model.py:42: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+[2026-05-04 02:38:12,729] INFO: Loading Wan2.1 I2V-14B-720P from /mnt/public/models/Wan-AI/Wan2.1-I2V-14B-720P
+[2026-05-04 02:39:11,033] INFO: loading /mnt/public/models/Wan-AI/Wan2.1-I2V-14B-720P/models_t5_umt5-xxl-enc-bf16.pth
+[2026-05-04 02:39:40,356] INFO: loading /mnt/public/models/Wan-AI/Wan2.1-I2V-14B-720P/Wan2.1_VAE.pth
+[2026-05-04 02:39:41,535] INFO: loading /mnt/public/models/Wan-AI/Wan2.1-I2V-14B-720P/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth
+[2026-05-04 02:40:04,458] INFO: Creating WanModel from /mnt/public/models/Wan-AI/Wan2.1-I2V-14B-720P
+Loading checkpoint shards:   0%|          | 0/7 [00:00<?, ?it/s]Loading checkpoint shards:  86%|████████▌ | 6/7 [00:00<00:00, 51.61it/s]Loading checkpoint shards: 100%|██████████| 7/7 [00:00<00:00, 51.42it/s]
+[2026-05-04 02:40:04,738] INFO: generate prompt08 -> /mnt2/users/yuyang/wm_workspace/long_range_bench_results/raw/wan2.1_i2v_14b_720p_5s/prompt08_B_rubik.mp4
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/clip.py:540: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(dtype=self.dtype):
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/vae.py:651: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/image2video.py:258: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.param_dtype), torch.no_grad(), no_sync():
+  0%|          | 0/40 [00:00<?, ?it/s]/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/model.py:546: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/model.py:297: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/model.py:305: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/model.py:312: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/model.py:344: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+  2%|▎         | 1/40 [01:11<46:36, 71.72s/it]  5%|▌         | 2/40 [02:23<45:18, 71.55s/it]  8%|▊         | 3/40 [03:34<44:08, 71.57s/it] 10%|█         | 4/40 [04:46<42:55, 71.53s/it] 12%|█▎        | 5/40 [05:57<41:42, 71.50s/it] 15%|█▌        | 6/40 [07:09<40:30, 71.49s/it] 18%|█▊        | 7/40 [08:20<39:20, 71.52s/it] 20%|██        | 8/40 [09:32<38:07, 71.47s/it] 22%|██▎       | 9/40 [10:43<36:56, 71.48s/it] 25%|██▌       | 10/40 [11:55<35:45, 71.52s/it] 28%|██▊       | 11/40 [13:06<34:35, 71.55s/it] 30%|███       | 12/40 [14:18<33:22, 71.52s/it] 32%|███▎      | 13/40 [15:29<32:10, 71.52s/it] 35%|███▌      | 14/40 [16:41<30:59, 71.53s/it] 38%|███▊      | 15/40 [17:52<29:47, 71.50s/it] 40%|████      | 16/40 [19:04<28:35, 71.49s/it] 42%|████▎     | 17/40 [20:15<27:25, 71.52s/it] 45%|████▌     | 18/40 [21:27<26:13, 71.52s/it] 48%|████▊     | 19/40 [22:38<25:01, 71.49s/it] 50%|█████     | 20/40 [23:50<23:50, 71.51s/it] 52%|█████▎    | 21/40 [25:01<22:38, 71.48s/it] 55%|█████▌    | 22/40 [26:13<21:26, 71.49s/it] 57%|█████▊    | 23/40 [27:24<20:15, 71.47s/it] 60%|██████    | 24/40 [28:36<19:04, 71.51s/it] 62%|██████▎   | 25/40 [29:47<17:51, 71.46s/it] 65%|██████▌   | 26/40 [30:58<16:39, 71.43s/it] 68%|██████▊   | 27/40 [32:10<15:28, 71.44s/it] 70%|███████   | 28/40 [33:21<14:17, 71.45s/it] 72%|███████▎  | 29/40 [34:33<13:06, 71.51s/it] 75%|███████▌  | 30/40 [35:44<11:54, 71.49s/it] 78%|███████▊  | 31/40 [36:56<10:43, 71.50s/it] 80%|████████  | 32/40 [38:08<09:32, 71.51s/it] 82%|████████▎ | 33/40 [39:19<08:20, 71.46s/it] 85%|████████▌ | 34/40 [40:30<07:08, 71.49s/it] 88%|████████▊ | 35/40 [41:42<05:57, 71.53s/it] 90%|█████████ | 36/40 [42:54<04:46, 71.50s/it] 92%|█████████▎| 37/40 [44:05<03:34, 71.46s/it] 95%|█████████▌| 38/40 [45:16<02:22, 71.42s/it] 98%|█████████▊| 39/40 [46:28<01:11, 71.43s/it]100%|██████████| 40/40 [47:39<00:00, 71.37s/it]100%|██████████| 40/40 [47:39<00:00, 71.48s/it]
+/mnt2/users/yuyang/wm_workspace/wan2.1/wan/modules/vae.py:658: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):

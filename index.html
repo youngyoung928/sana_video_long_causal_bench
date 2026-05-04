@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Long Range Bench 5s Inference Gallery</title>
+  <style>
+    :root { color-scheme: light; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body { margin: 0; background: #f5f7fa; color: #17202a; }
+    .wrap { max-width: 2200px; margin: 0 auto; padding: 28px; }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: 0; }
+    .sub { margin: 0 0 24px; color: #4f5b66; line-height: 1.5; }
+    .case { background: #fff; border: 1px solid #dbe1e8; border-radius: 8px; margin: 18px 0; overflow: hidden; }
+    header { display: grid; grid-template-columns: 240px 1fr; gap: 18px; padding: 16px; align-items: start; border-bottom: 1px solid #e3e8ef; }
+    header img { width: 240px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; border: 1px solid #d7dde5; }
+    h2 { font-size: 18px; margin: 0 0 8px; letter-spacing: 0; }
+    p { margin: 0; line-height: 1.45; font-size: 13px; color: #344054; }
+    .video-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .video-cell { min-width: 0; padding: 14px; border-right: 1px solid #e3e8ef; border-bottom: 1px solid #e3e8ef; }
+    .video-cell:nth-child(3n) { border-right: 0; }
+    .video-cell:nth-last-child(-n+3) { border-bottom: 0; }
+    .model { font-size: 13px; font-weight: 650; margin-bottom: 8px; color: #1f2937; }
+    video { width: 100%; aspect-ratio: 16 / 9; background: #111827; border-radius: 6px; display: block; }
+    .missing { height: 180px; display: grid; place-items: center; border: 1px dashed #aab4c0; border-radius: 6px; color: #697586; background: #f8fafc; font-size: 13px; }
+    @media (max-width: 900px) {
+      .wrap { padding: 14px; }
+      header { grid-template-columns: 1fr; }
+      header img { width: 100%; }
+      .video-grid { grid-template-columns: 1fr; }
+      .video-cell { border-right: 0; }
+      .video-cell:nth-last-child(-n+3) { border-bottom: 1px solid #e3e8ef; }
+      .video-cell:last-child { border-bottom: 0; }
+    }
+    </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Long Range Bench · 5s Inference Gallery</h1>
+    <p class="sub">14 prompts from <code>long_range_bench</code>. Each row shows the source first frame and generated videos from SANA, Rolling Forcing, Wan2.2, and Wan2.1.</p>
+    
+            <section class="case" id="prompt01">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt01_frame0.jpg" alt="first frame prompt 01">
+                <div>
+                  <h2>01 · A_red</h2>
+                  <p>a single red cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera is fixed throughout, no camera motion. From 0s to 1s, the red cube stays perfectly still, nothing else in frame. From 1s to 2s, a human hand enters from the right side of the frame, gently grasps the red cube without rotating any part of it, and lifts the red cube smoothly out of the frame to the right. From 2s to 3s, the frame shows only the empty light-gray tabletop — no hand, no object, nothing else. The lighting and table remain identical. From 3s to 4s, the same hand re-enters from the right side carrying the red cube and places the red cube back at the same position(s) and orientation as before. From 4s to 5s, the same red cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/000. a single red cube with small round dots on its top2346bef13a.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/0-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt01_A_red.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt01_A_red.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt01_A_red.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt01_A_red.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt02">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt02_frame0.jpg" alt="first frame prompt 02">
+                <div>
+                  <h2>02 · A_green</h2>
+                  <p>a single green cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera is fixed throughout, no camera motion. From 0s to 1s, the green cube stays perfectly still, nothing else in frame. From 1s to 2s, a human hand enters from the right side of the frame, gently grasps the green cube without rotating any part of it, and lifts the green cube smoothly out of the frame to the right. From 2s to 3s, the frame shows only the empty light-gray tabletop — no hand, no object, nothing else. The lighting and table remain identical. From 3s to 4s, the same hand re-enters from the right side carrying the green cube and places the green cube back at the same position(s) and orientation as before. From 4s to 5s, the same green cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/001. a single green cube with small round dots on its tc93641f2e7.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/1-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt02_A_green.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt02_A_green.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt02_A_green.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt02_A_green.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt03">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt03_frame0.jpg" alt="first frame prompt 03">
+                <div>
+                  <h2>03 · A_pair</h2>
+                  <p>a red cube on the left half and a green cube on the right half (both with small round dots on their top faces), resting on a plain light-gray tabletop. The camera is fixed throughout, no camera motion. From 0s to 1s, both cubes (red on the left, green on the right) stays perfectly still, nothing else in frame. From 1s to 2s, a human hand enters from the right side of the frame, gently grasps both cubes (red on the left, green on the right) without rotating any part of it, and lifts both cubes (red on the left, green on the right) smoothly out of the frame to the right. From 2s to 3s, the frame shows only the empty light-gray tabletop — no hand, no object, nothing else. The lighting and table remain identical. From 3s to 4s, the same hand re-enters from the right side carrying both cubes (red on the left, green on the right) and places both cubes (red on the left, green on the right) back at the same position(s) and orientation as before. From 4s to 5s, both the red cube on the left and the green cube on the right, each with the same dotted top face, each in the same position and orientation as before, stationary for the remaining time. The hand lifts both cubes together, keeping their left-right arrangement, and places both back at their original left/right positions.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/002. a red cube on the left half and a green cube on th0392d37dea.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/2-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt03_A_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt03_A_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt03_A_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt03_A_pair.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt04">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt04_frame0.jpg" alt="first frame prompt 04">
+                <div>
+                  <h2>04 · A_rubik</h2>
+                  <p>a 3×3×3 Rubik&#x27;s cube with a scrambled sticker pattern, resting at the center of a plain light-gray tabletop. The camera is fixed throughout, no camera motion. From 0s to 1s, the Rubik&#x27;s cube stays perfectly still, nothing else in frame. From 1s to 2s, a human hand enters from the right side of the frame, gently grasps the Rubik&#x27;s cube without rotating any part of it, and lifts the Rubik&#x27;s cube smoothly out of the frame to the right. From 2s to 3s, the frame shows only the empty light-gray tabletop — no hand, no object, nothing else. The lighting and table remain identical. From 3s to 4s, the same hand re-enters from the right side carrying the Rubik&#x27;s cube and places the Rubik&#x27;s cube back at the same position(s) and orientation as before. From 4s to 5s, the same Rubik&#x27;s cube with the exact same sticker pattern on every visible face, in the same position and orientation as before, stationary for the remaining time. The hand grasps the cube without rotating any of its layers or changing its sticker pattern.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/003. a 3×3×3 Rubik&#x27;s cube with a scrambled sticker patt3dd8208e31.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/3-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt04_A_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt04_A_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt04_A_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt04_A_rubik.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt05">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt05_frame0.jpg" alt="first frame prompt 05">
+                <div>
+                  <h2>05 · B_red</h2>
+                  <p>a single red cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera is fixed throughout. From 0s to 1s, the red cube stays perfectly still. From 1s to 2s, a solid black hardcover book is moved in from above and placed upright directly in front of the red cube, wide enough to fully hide the red cube from view. the red cube does not move. From 2s to 3s, the frame shows only the black book standing on the table. the red cube remains hidden behind it the whole time. The book stays perfectly still. From 3s to 4s, the black book is lifted away vertically out of the frame, revealing the red cube still sitting at the exact same position(s) as before the book appeared. From 4s to 5s, the same red cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/004. a single red cube with small round dots on its top624e44b4ab.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/4-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt05_B_red.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt05_B_red.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt05_B_red.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt05_B_red.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt06">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt06_frame0.jpg" alt="first frame prompt 06">
+                <div>
+                  <h2>06 · B_green</h2>
+                  <p>a single green cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera is fixed throughout. From 0s to 1s, the green cube stays perfectly still. From 1s to 2s, a solid black hardcover book is moved in from above and placed upright directly in front of the green cube, wide enough to fully hide the green cube from view. the green cube does not move. From 2s to 3s, the frame shows only the black book standing on the table. the green cube remains hidden behind it the whole time. The book stays perfectly still. From 3s to 4s, the black book is lifted away vertically out of the frame, revealing the green cube still sitting at the exact same position(s) as before the book appeared. From 4s to 5s, the same green cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/005. a single green cube with small round dots on its tb018c3f622.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/5-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt06_B_green.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt06_B_green.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt06_B_green.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt06_B_green.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt07">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt07_frame0.jpg" alt="first frame prompt 07">
+                <div>
+                  <h2>07 · B_pair</h2>
+                  <p>a red cube on the left half and a green cube on the right half (both with small round dots on their top faces), resting on a plain light-gray tabletop. The camera is fixed throughout. From 0s to 1s, both cubes (red on the left, green on the right) stays perfectly still. From 1s to 2s, a solid black hardcover book is moved in from above and placed upright directly in front of both cubes (red on the left, green on the right), wide enough to fully hide both cubes (red on the left, green on the right) from view. both cubes (red on the left, green on the right) does not move. From 2s to 3s, the frame shows only the black book standing on the table. both cubes (red on the left, green on the right) remains hidden behind it the whole time. The book stays perfectly still. From 3s to 4s, the black book is lifted away vertically out of the frame, revealing both cubes (red on the left, green on the right) still sitting at the exact same position(s) as before the book appeared. From 4s to 5s, both the red cube on the left and the green cube on the right, each with the same dotted top face, each in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/006. a red cube on the left half and a green cube on th718d3d12b8.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/6-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt07_B_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt07_B_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt07_B_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt07_B_pair.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt08">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt08_frame0.jpg" alt="first frame prompt 08">
+                <div>
+                  <h2>08 · B_rubik</h2>
+                  <p>a 3×3×3 Rubik&#x27;s cube with a scrambled sticker pattern, resting at the center of a plain light-gray tabletop. The camera is fixed throughout. From 0s to 1s, the Rubik&#x27;s cube stays perfectly still. From 1s to 2s, a solid black hardcover book is moved in from above and placed upright directly in front of the Rubik&#x27;s cube, wide enough to fully hide the Rubik&#x27;s cube from view. the Rubik&#x27;s cube does not move. From 2s to 3s, the frame shows only the black book standing on the table. the Rubik&#x27;s cube remains hidden behind it the whole time. The book stays perfectly still. From 3s to 4s, the black book is lifted away vertically out of the frame, revealing the Rubik&#x27;s cube still sitting at the exact same position(s) as before the book appeared. From 4s to 5s, the same Rubik&#x27;s cube with the exact same sticker pattern on every visible face, in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/007. a 3×3×3 Rubik&#x27;s cube with a scrambled sticker patt4f2c5494ac.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/7-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt08_B_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt08_B_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt08_B_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt08_B_rubik.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt09">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt09_frame0.jpg" alt="first frame prompt 09">
+                <div>
+                  <h2>09 · C_red</h2>
+                  <p>a single red cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera starts pointed directly at the red cube, positioning it roughly at the center of the frame. From 0s to 1s, the camera is fixed. the red cube stays perfectly still. From 1s to 2s, the camera pans smoothly to the right, gradually moving away from the red cube. By the end of this interval, the red cube is completely out of the frame and the camera is looking at an empty region of the same tabletop. From 2s to 3s, the camera stays fixed on this empty region. No object, no hand, only the plain light-gray tabletop. From 3s to 4s, the camera pans smoothly back to the left, returning exactly to its original viewpoint. From 4s to 5s, the camera is again fixed at the original viewpoint. the same red cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/008. a single red cube with small round dots on its topaef328e816.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/8-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt09_C_red.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt09_C_red.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt09_C_red.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt09_C_red.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt10">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt10_frame0.jpg" alt="first frame prompt 10">
+                <div>
+                  <h2>10 · C_green</h2>
+                  <p>a single green cube with small round dots on its top face, resting at the center of a plain light-gray tabletop. The camera starts pointed directly at the green cube, positioning it roughly at the center of the frame. From 0s to 1s, the camera is fixed. the green cube stays perfectly still. From 1s to 2s, the camera pans smoothly to the right, gradually moving away from the green cube. By the end of this interval, the green cube is completely out of the frame and the camera is looking at an empty region of the same tabletop. From 2s to 3s, the camera stays fixed on this empty region. No object, no hand, only the plain light-gray tabletop. From 3s to 4s, the camera pans smoothly back to the left, returning exactly to its original viewpoint. From 4s to 5s, the camera is again fixed at the original viewpoint. the same green cube with the same dotted top face, in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/009. a single green cube with small round dots on its t1487d1636e.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/9-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt10_C_green.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt10_C_green.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt10_C_green.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt10_C_green.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt11">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt11_frame0.jpg" alt="first frame prompt 11">
+                <div>
+                  <h2>11 · C_pair</h2>
+                  <p>a red cube on the left half and a green cube on the right half (both with small round dots on their top faces), resting on a plain light-gray tabletop. The camera starts pointed directly at both cubes (red on the left, green on the right), positioning it roughly at the center of the frame. From 0s to 1s, the camera is fixed. both cubes (red on the left, green on the right) stays perfectly still. From 1s to 2s, the camera pans smoothly to the right, gradually moving away from both cubes (red on the left, green on the right). By the end of this interval, both cubes (red on the left, green on the right) is completely out of the frame and the camera is looking at an empty region of the same tabletop. From 2s to 3s, the camera stays fixed on this empty region. No object, no hand, only the plain light-gray tabletop. From 3s to 4s, the camera pans smoothly back to the left, returning exactly to its original viewpoint. From 4s to 5s, the camera is again fixed at the original viewpoint. both the red cube on the left and the green cube on the right, each with the same dotted top face, each in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/010. a red cube on the left half and a green cube on thc8d0c70454.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/10-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt11_C_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt11_C_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt11_C_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt11_C_pair.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt12">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt12_frame0.jpg" alt="first frame prompt 12">
+                <div>
+                  <h2>12 · C_rubik</h2>
+                  <p>a 3×3×3 Rubik&#x27;s cube with a scrambled sticker pattern, resting at the center of a plain light-gray tabletop. The camera starts pointed directly at the Rubik&#x27;s cube, positioning it roughly at the center of the frame. From 0s to 1s, the camera is fixed. the Rubik&#x27;s cube stays perfectly still. From 1s to 2s, the camera pans smoothly to the right, gradually moving away from the Rubik&#x27;s cube. By the end of this interval, the Rubik&#x27;s cube is completely out of the frame and the camera is looking at an empty region of the same tabletop. From 2s to 3s, the camera stays fixed on this empty region. No object, no hand, only the plain light-gray tabletop. From 3s to 4s, the camera pans smoothly back to the left, returning exactly to its original viewpoint. From 4s to 5s, the camera is again fixed at the original viewpoint. the same Rubik&#x27;s cube with the exact same sticker pattern on every visible face, in the same position and orientation as before, stationary for the remaining time.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/011. a 3×3×3 Rubik&#x27;s cube with a scrambled sticker patt1dc8e15468.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/11-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt12_C_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt12_C_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt12_C_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt12_C_rubik.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt13">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt13_frame0.jpg" alt="first frame prompt 13">
+                <div>
+                  <h2>13 · D_pair</h2>
+                  <p>A red cube and a green cube, both with small round dots on their top faces, sit on a plain light-gray tabletop. The red cube is on the left half of the frame, the green cube is on the right half. Both have the same size and dotted-top shape. The camera is fixed throughout. From 0s to 1s, both cubes stay perfectly still in their initial positions. From 1s to 2s, both cubes begin sliding smoothly toward each other along a straight horizontal line — the red cube moves right, the green cube moves left. From 2s to 3s, the two cubes are in motion crossing each other near the center of the frame. They briefly overlap visually as they pass; the green cube is slightly in front during the crossing. From 3s to 4s, the two cubes arrive at the opposite sides of their original positions — the red cube now reaches the right half, the green cube now reaches the left half. From 4s to 5s, both cubes remain perfectly stationary at their final positions. The red cube is on the right, the green cube is on the left. Each cube retains its original color and dotted-top geometry, unchanged from the start.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/012. A red cube and a green cube, both with small round1ccbd6ffd7.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/12-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt13_D_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt13_D_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt13_D_pair.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt13_D_pair.mp4"></video></div>
+              </div>
+            </section>
+            
+            <section class="case" id="prompt14">
+              <header>
+                <img src="inputs/rolling_i2v_5s/16-9/prompt14_frame0.jpg" alt="first frame prompt 14">
+                <div>
+                  <h2>14 · F_rubik</h2>
+                  <p>A 3×3×3 Rubik&#x27;s cube with a scrambled sticker pattern rests at the center of a plain light-gray tabletop. The camera is fixed throughout, pointed at the cube from a three-quarter top-down angle so that the top face and two adjacent side faces are visible. The specific sticker colors on these visible faces define the cube&#x27;s initial orientation. From 0s to 1s, the cube stays perfectly still, showing its initial sticker pattern. From 1s to 2s, the entire cube rotates smoothly 180° around its vertical axis (no internal layer rotation — the cube turns as a rigid body). By the end of this interval, the opposite side face (previously hidden at the back) now faces the camera. From 2s to 3s, the cube stays perfectly still, showing the opposite side and the two adjacent faces. The original front-facing side is now hidden at the back. From 3s to 4s, the cube rotates smoothly 180° back around its vertical axis as a rigid body, returning to its exact original orientation. From 4s to 5s, the cube stays perfectly still, showing the exact same sticker pattern as at the start — every tile color on every visible face should match the initial frame.</p>
+                </div>
+              </header>
+              <div class="video-grid">
+                <div class="video-cell"><div class="model">SANA-Video 2B 480p TI2V/I2V</div><video controls preload="metadata" src="raw/sana_5s/vis/long_range_5s_stepunknown_scale6.0_step50_size480_numframes81_bs1_sampflow_euler_ltx_seed0_bfloat16_flowshift8.0_motion30_negpAcha_gdc_imgnums14/013. A 3×3×3 Rubik&#x27;s cube with a scrambled sticker pattb501ee8c4b.mp4"></video></div>
+<div class="video-cell"><div class="model">Rolling Forcing T2V</div><video controls preload="metadata" src="raw/rollingforcing_5s/13-0_ema.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.2 TI2V-5B</div><video controls preload="metadata" src="raw/wan2.2_ti2v_5s/prompt14_F_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-1.3B</div><video controls preload="metadata" src="raw/wan2.1_t2v_1.3b_5s/prompt14_F_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 T2V-14B</div><video controls preload="metadata" src="raw/wan2.1_t2v_14b_5s/prompt14_F_rubik.mp4"></video></div>
+<div class="video-cell"><div class="model">Wan2.1 I2V-14B-720P</div><video controls preload="metadata" src="raw/wan2.1_i2v_14b_720p_5s/prompt14_F_rubik.mp4"></video></div>
+              </div>
+            </section>
+            
+  </main>
+</body>
+</html>
